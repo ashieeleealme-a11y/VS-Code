@@ -1,0 +1,61 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Helvetica Neue", Arial, sans-serif; line-height: 1.7; color: #3b302a;
+  background: url("images/background.svg") center top / cover fixed, #faf7f2; }
+nav { display: flex; justify-content: center; gap: 32px; padding: 24px; }
+nav a { color: #3b302a; text-decoration: none; text-transform: uppercase; font-size: 12px; letter-spacing: 2px; border-bottom: 1px solid transparent; }
+nav a:hover { border-color: #7a5543; }
+header { text-align: center; padding: 24px 16px 40px; }
+h1, h2 { font-family: Georgia, serif; font-weight: normal; }
+h1 { font-size: 36px; margin: 16px 0 4px; }
+.tagline { font-style: italic; color: #7a5543; margin: 0; }
+.avatar { width: 170px; height: 170px; border-radius: 85px 85px 12px 12px; object-fit: cover; }
+main { max-width: 760px; margin: auto; padding: 0 20px; }
+section, article { border-top: 1px solid #d9cec3; padding: 28px 0; }
+h2 { font-size: 22px; margin: 0 0 16px; }
+.chips { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; padding: 0; }
+.chips li { border: 1px solid #7a5543; border-radius: 20px; padding: 4px 18px; }
+dl { display: grid; grid-template-columns: max-content 1fr; gap: 6px 24px; }
+dt { color: #7a5543; }
+dd { margin: 0; }
+blockquote { margin: 24px 0 0; font: italic 20px Georgia, serif; text-align: center; }
+video, audio { width: 100%; }
+video { max-height: 520px; }
+.songs li { margin-bottom: 14px; }
+.album { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+.album img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 6px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 0 32px; }
+.button { display: inline-block; color: #3b302a; border: 1px solid #3b302a; border-radius: 20px; padding: 6px 18px; text-decoration: none; }
+.button:hover { background: #3b302a; color: #faf7f2; }
+footer { text-align: center; font-size: 12px; color: #8a7b70; padding: 32px; }
+
+/* Dark editorial theme */
+body { color: #c9c6c0; background: url("images/background.svg") center / cover fixed, #0c0c0d; }
+nav { position: sticky; top: 12px; z-index: 5; width: max-content; max-width: 95%; margin: 12px auto; padding: 8px 10px; gap: 6px; background: rgba(24,24,26,.85); border: 1px solid #2c2c2f; border-radius: 40px; }
+nav a { color: #c9c6c0; padding: 4px 16px; border: 0; border-radius: 30px; }
+nav a:hover { background: #f4f1ea; color: #0c0c0d; }
+h1, h2, blockquote, .tagline { font-family: "Instrument Serif", Georgia, serif; color: #f4f1ea; }
+h1 { font-size: clamp(44px, 7vw, 72px); line-height: 1.05; }
+h2 { font-size: 32px; }
+header, main, section, article { animation: rise .9s ease both; }
+.hero { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 48px; max-width: 1000px; margin: auto; padding: 56px 20px; text-align: left; }
+.intro { flex: 1 1 340px; }
+.eyebrow { font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #85827d; }
+.tagline { font-size: 24px; }
+.portrait { margin: 0; padding: 10px; background: #161618; border: 1px solid #2c2c2f; border-radius: 18px; transform: rotate(2deg); transition: transform .4s; }
+.portrait:hover { transform: rotate(0); }
+.portrait img { display: block; width: 280px; height: 340px; object-fit: cover; border-radius: 12px; filter: grayscale(1); transition: filter .4s; }
+.portrait:hover img { filter: none; }
+figcaption { font-size: 11px; letter-spacing: 2px; text-align: center; padding-top: 8px; }
+.marquee { overflow: hidden; white-space: nowrap; border-block: 1px solid #2c2c2f; margin-bottom: 32px; }
+.marquee p { display: inline-block; margin: 8px 0; font: italic 34px "Instrument Serif", Georgia, serif; animation: slide 30s linear infinite; }
+section, article { border-color: #2c2c2f; }
+.chips li { border-color: #55524d; }
+dt { color: #85827d; }
+.button { color: #f4f1ea; border-color: #55524d; margin-right: 6px; }
+.button.solid, .button:hover { background: #f4f1ea; color: #0c0c0d; }
+.album img { transition: transform .3s; }
+.album img:hover { transform: scale(1.04); }
+footer { color: #85827d; }
+@keyframes rise { from { opacity: 0; transform: translateY(18px); } }
+@keyframes slide { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
